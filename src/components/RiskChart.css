@@ -1,0 +1,36 @@
+/* RiskChart.css */
+.chart-container {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  font-family: var(--font-heading);
+}
+
+.chart-wrapper {
+  position: relative;
+}
+
+.custom-tooltip {
+  background-color: var(--bg-sidebar);
+  color: var(--text-inverse);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  box-shadow: var(--shadow-md);
+}
+
+.custom-tooltip .label {
+  margin: 0;
+  font-weight: 500;
+}
+
+.chart-x-legend {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-top: 16px;
+}
